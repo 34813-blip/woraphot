@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+header {
+    background-color: darkgrey;
+    color: aliceblue;
+    padding: 100px 0;
+    text-align: center;
+}
+nav {
+    background-color: rgb(247, 0, 0);
+    color: aliceblue;
+    text-align: center;
+}
+body {
+    font-family: "Sriracha", cursive;
+    background-color: rgb(228, 192, 146);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+}
+

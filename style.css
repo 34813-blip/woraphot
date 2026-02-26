@@ -1,0 +1,116 @@
+.card {
+    background-color: #ff0000;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+    width: 300px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+body {
+    background-color: #a9ffb0;
+    background-image: url("image7.png");
+    background-repeat: repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    border-style: groove;
+}
+.dot {
+    border-style: groove;
+border-width: 9px;
+}
+div{
+    width: 300px;
+    height: 200px;
+    background-color: hwb(253 0% 47%);
+    padding: 20px;
+    border: 100px;
+    margin: 100px;
+    border: 10px solid rgb(0, 140, 255);
+    text-align: justify;
+    text-decoration: underline;
+    font-family: Serif;
+    font-size: 50px;
+    font-style: italic;
+}
+nav {
+
+    background-color: #0400ff00;
+    color: aliceblue;
+    text-align: center;
+
+}
+nav ul {
+   width: 300px;
+    height: 200px;
+    background-color: rgb(0, 60, 255);
+    padding: 20px;
+    border: 100px;
+    margin: 100px;
+    border: 10px solid rgb(0, 140, 255);
+    text-align: justify;
+    text-decoration: underline;
+    font-family: italic;
+    font-size: 50px;
+    font-style: italic;
+  list-style: none;
+  padding: 5;
+  margin: 5;
+  background-color:hwb(253 0% 47%);
+}
+nav ul li {
+   width: 500px;
+    height: 200px;
+    background-color: rgb(0, 60, 255);
+    padding: 20px;
+    border: 100px;
+    margin: 100px;
+    border: 10px solid rgb(0, 140, 255);
+    text-align: justify;
+    text-decoration: underline;
+    font-family: italic;
+    font-size: 90px;
+    font-style: italic;
+  list-style: none;
+  padding: 5;
+  margin: 5;
+  background-color:hwb(253 0% 47%);
+  border: 520px solid rgb(0, 140, 255);
+  
+}
+.image-box {
+  /* 1. กำหนดที่อยู่ของรูปภาพ (ใส่ URL หรือชื่อไฟล์) */
+  background-image: url('https://i.redd.it/tam99dfwwos61.png');
+  
+  /* 2. จัดการขนาดของภาพ (cover = ให้ภาพขยายเต็มพื้นที่พอดีโดยไม่เบี้ยว) */
+  background-size: cover;
+  
+  /* 3. จัดตำแหน่งของภาพให้อยู่กึ่งกลาง */
+  background-position: center;
+  
+  /* 4. ป้องกันไม่ให้ภาพเล่นซ้ำ (กรณีภาพเล็กกว่ากล่อง) */
+  background-repeat: no-repeat;
+  
+  /* 5. กำหนดขนาดของกล่องเพื่อให้มองเห็นภาพได้ */
+  width: 100%; 
+  max-width: 400px;
+  height: 300px;
+  
+  /* ตกแต่งเพิ่มเติม (ใส่หรือไม่ใส่ก็ได้) */
+  border-radius: 10px; /* ขอบมน */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* เงา */
+}
+.profile-pic {
+  width: 100%; 
+  max-width: 400px;
+  height: 300px;
+ /* ตกแต่งเพิ่มเติม (ใส่หรือไม่ใส่ก็ได้) */
+  border-radius: 50px; /* ขอบมน */
+  box-shadow: 0 4px 8px rgb(255, 208, 0); /* เงา */
+  
+  /* สั่งให้ภาพครอบคลุมพื้นที่ 200x200 โดยไม่ผิดสัดส่วน */
+  object-fit: cover; 
+  
+  /* จัดตำแหน่งของจุดโฟกัสภาพ (กึ่งกลาง) */
+  object-position: calc():
+  }
