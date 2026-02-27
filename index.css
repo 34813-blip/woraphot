@@ -1,21 +1,153 @@
-@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
-header {
-    background-color: darkgrey;
-    color: aliceblue;
-    padding: 100px 0;
-    text-align: center;
-}
-nav {
-    background-color: rgb(247, 0, 0);
-    color: aliceblue;
-    text-align: center;
-}
+/* --- style.css (Premium EVA-01 Edition) --- */
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,700;1,700&display=swap');
+
+/* ตั้งค่าพื้นหลังให้ดูลึกและมีมิติ */
 body {
-    font-family: "Sriracha", cursive;
-    background-color: rgb(228, 192, 146);
-    background-repeat: no-repeat;
+    background-color: #05050a;
+    background-image: 
+        radial-gradient(circle at 50% 0%, rgba(162, 85, 255, 0.15) 0%, transparent 60%),
+        url('https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4');
     background-size: cover;
+    background-position: center;
     background-attachment: fixed;
-    text-align: center;
+    color: #e0e0e0;
+    font-family: 'Chakra Petch', sans-serif;
+    margin: 0;
+    padding-top: 100px; /* หลบ Navbar */
+    min-height: 100vh;
 }
 
+/* แถบ Navbar กระจกฝ้า */
+.navbar {
+    background: rgba(5, 5, 10, 0.7);
+    backdrop-filter: blur(15px); /* เอฟเฟกต์กระจกฝ้าเบลอพื้นหลัง */
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 2px solid #76ff03;
+    box-shadow: 0 4px 30px rgba(118, 255, 3, 0.15);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+/* กล่องเนื้อหาหลัก (Glassmorphism & Animation) */
+.container {
+    background: rgba(15, 15, 25, 0.6); /* พื้นหลังโปร่งแสง */
+    backdrop-filter: blur(12px); /* กระจกฝ้า */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(162, 85, 255, 0.5); /* ขอบบางๆ สีม่วง */
+    border-top: 4px solid #a255ff; /* ขอบบนหนาขึ้น */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5), 0 0 20px rgba(162, 85, 255, 0.2);
+    max-width: 850px;
+    margin: 0 auto 50px auto;
+    padding: 50px;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    
+    /* อนิเมชั่นตอนเปิดเว็บ */
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+/* ลายเส้นเตือนภัยสไตล์ NERV แปะไว้บนสุดของกล่อง */
+.container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    background: repeating-linear-gradient(
+        45deg,
+        #ff3366, #ff3366 10px,
+        #111 10px, #111 20px
+    );
+}
+
+/* หัวข้อเรืองแสงขั้นสุด */
+h1 {
+    color: #fff;
+    font-size: 3em;
+    text-align: center;
+    letter-spacing: 5px;
+    text-shadow: 0 0 10px #76ff03, 0 0 20px #76ff03, 0 0 40px #76ff03; /* เรืองแสง 3 ชั้น */
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #a255ff;
+    text-align: center;
+    letter-spacing: 2px;
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(162, 85, 255, 0.3);
+    padding-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+/* รูปภาพตกแต่งกรอบ */
+.hero-image {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #76ff03;
+    box-shadow: 0 0 20px rgba(118, 255, 3, 0.2);
+    margin: 20px 0;
+    transition: transform 0.5s; /* เตรียมไว้สำหรับตอนชี้เมาส์ */
+}
+
+.hero-image:hover {
+    transform: scale(1.02); /* เอาเมาส์ชี้แล้วรูปขยายขึ้นนิดนึง */
+}
+
+/* ปุ่มกดสไตล์โฮโลแกรม */
+.nav-btn {
+    display: inline-block;
+    margin: 0 15px;
+    text-decoration: none;
+    background: rgba(162, 85, 255, 0.05);
+    border: 1px solid rgba(162, 85, 255, 0.5);
+    color: #a255ff;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-btn:hover, .nav-btn.active {
+    background: #a255ff;
+    color: #fff;
+    box-shadow: 0 0 15px #a255ff, 0 0 30px #a255ff;
+    border-color: #a255ff;
+    transform: translateY(-2px);
+}
+
+.nav-btn.active {
+    background: #76ff03;
+    color: #000;
+    border-color: #76ff03;
+    box-shadow: 0 0 15px #76ff03;
+}
+
+/* อนิเมชั่นเลื่อนขึ้นและชัดขึ้น (Keyframes) */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
